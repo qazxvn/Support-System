@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ClassLibrary1/ClassLibrary1.csproj" />
+  <Project Path="Server/Server.csproj" />
+  <Project Path="Support System/Support System.csproj" />
+</Solution>

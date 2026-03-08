@@ -1,0 +1,62 @@
+<Window x:Class="Support_System.Views.ModeratorWindowView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:local="clr-namespace:Support_System.Views"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="Панель Модератора" Height="550" Width="400" Background="#2D2D30">
+
+    <Window.Resources>
+        <Style TargetType="ListBox">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Border Background="#252526" BorderBrush="#3F3F46" BorderThickness="0,0,1,0">
+            <DockPanel>
+                <TextBlock Text="СПИСОК ПОДДЕРЖКИ" DockPanel.Dock="Top" 
+                           Foreground="#569CD6" FontWeight="Bold" Margin="15,15,15,10"/>
+                
+                <ListBox ItemsSource="{Binding Supports}" SelectedItem="{Binding SelectedSupport}">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Border Background="#333337" CornerRadius="4" Padding="12" Margin="10,5" 
+                                    BorderBrush="#434346" BorderThickness="1">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    
+                                    <StackPanel VerticalAlignment="Center">
+                                        <TextBlock Text="{Binding SupportName}" Foreground="#DCDCDC" 
+                                                   FontWeight="Bold" FontSize="14"/>
+                                        <TextBlock Text="Сотрудник поддержки" Foreground="#808080" 
+                                                   FontSize="11" Margin="0,2,0,0"/>
+                                    </StackPanel>
+
+                                    <Button Grid.Column="1" Content="Удалить" 
+                                            Command="{Binding DataContext.DeleteSupportCommand, RelativeSource={RelativeSource AncestorType=ListBox}}" 
+                                            CommandParameter="{Binding}" 
+                                            Background="#9A3B3B" Foreground="White" 
+                                            Padding="10,5" Cursor="Hand" VerticalAlignment="Center">
+                                        <Button.Resources>
+                                            <Style TargetType="Border">
+                                                <Setter Property="CornerRadius" Value="3"/>
+                                            </Style>
+                                        </Button.Resources>
+                                    </Button>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </DockPanel>
+        </Border>
+    </Grid>
+</Window>

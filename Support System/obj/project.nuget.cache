@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "AEoU8jQAg+0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Gasta144\\RiderProjects\\Support System\\Support System\\Support System.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Gasta144\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.aspnetcore.connections.abstractions\\10.0.2\\microsoft.aspnetcore.connections.abstractions.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.aspnetcore.http.connections.client\\10.0.2\\microsoft.aspnetcore.http.connections.client.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.aspnetcore.http.connections.common\\10.0.2\\microsoft.aspnetcore.http.connections.common.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.aspnetcore.signalr.client\\10.0.2\\microsoft.aspnetcore.signalr.client.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.aspnetcore.signalr.client.core\\10.0.2\\microsoft.aspnetcore.signalr.client.core.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.aspnetcore.signalr.common\\10.0.2\\microsoft.aspnetcore.signalr.common.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.aspnetcore.signalr.protocols.json\\10.0.2\\microsoft.aspnetcore.signalr.protocols.json.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.2\\microsoft.extensions.dependencyinjection.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.2\\microsoft.extensions.dependencyinjection.abstractions.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.extensions.features\\10.0.2\\microsoft.extensions.features.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.extensions.logging\\10.0.2\\microsoft.extensions.logging.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.2\\microsoft.extensions.logging.abstractions.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.extensions.options\\10.0.2\\microsoft.extensions.options.10.0.2.nupkg.sha512",
+    "C:\\Users\\Gasta144\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.2\\microsoft.extensions.primitives.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

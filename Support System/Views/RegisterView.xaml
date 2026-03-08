@@ -1,0 +1,197 @@
+<Window x:Class="Support_System.Views.RegisterView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:local="clr-namespace:Support_System.Views"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="RegisterView" Height="550" Width="400">
+    <Window.Resources>
+        <RadialGradientBrush x:Key="GunmetalRadial" Center="0.5,0.5" RadiusX="1" RadiusY="1">
+            <GradientStop Color="#FF3C4147" Offset="0.0"/>
+            <GradientStop Color="#FF1C1E22" Offset="1.0"/>
+        </RadialGradientBrush>
+    </Window.Resources>
+    
+    <Grid Background="{StaticResource GunmetalRadial}">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            
+            <TextBlock Grid.Row="0" HorizontalAlignment="Center" Margin="10" FontSize="30" >Register
+                <TextBlock.Style>
+                    <Style TargetType="TextBlock">
+                        <Setter Property="FontSize" Value="30"></Setter>
+                        <Setter Property="FontWeight" Value="Bold"></Setter>
+                        <Setter Property="HorizontalAlignment" Value="Center"></Setter>
+                        <Setter Property="Foreground" Value="LightCyan"></Setter>
+                    </Style>
+                </TextBlock.Style>
+            </TextBlock>
+        
+            <TextBlock Grid.Row="1" HorizontalAlignment="Center" Margin="15" FontSize="20" FontWeight="Light">Email
+                <TextBlock.Style>
+                    <Style TargetType="TextBlock">
+                        <Setter Property="FontSize" Value="30"></Setter>
+                        <Setter Property="FontWeight" Value="Bold"></Setter>
+                        <Setter Property="HorizontalAlignment" Value="Center"></Setter>
+                        <Setter Property="Foreground" Value="LightCyan"></Setter>
+                    </Style>
+                </TextBlock.Style>
+            </TextBlock>
+            <TextBox Grid.Row="2" Width="200" Text="{Binding Email}">
+                <TextBox.Style>
+                    <Style TargetType="TextBox">
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="TextBox">
+                                    <Border x:Name="border" 
+                                            CornerRadius="8" 
+                                            BorderBrush="Black" 
+                                            BorderThickness="2" 
+                                            Background="LightCyan"
+                                            Padding="4">
+                                        <ScrollViewer x:Name="PART_ContentHost" Focusable="False"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                </TextBox.Style>
+            </TextBox>
+            
+            <TextBlock Grid.Row="3" HorizontalAlignment="Center" Margin="15" FontSize="20" FontWeight="Light">Password
+                <TextBlock.Style>
+                    <Style TargetType="TextBlock">
+                        <Setter Property="FontSize" Value="30"></Setter>
+                        <Setter Property="FontWeight" Value="Bold"></Setter>
+                        <Setter Property="HorizontalAlignment" Value="Center"></Setter>
+                        <Setter Property="Foreground" Value="LightCyan"></Setter>
+                    </Style>
+                </TextBlock.Style>
+            </TextBlock>
+            <TextBox Grid.Row="4" Width="200" Text="{Binding Password, UpdateSourceTrigger=PropertyChanged}">
+                <TextBox.Style>
+                    <Style TargetType="TextBox">
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="TextBox">
+                                    <Border x:Name="border" 
+                                            CornerRadius="8" 
+                                            BorderBrush="Black" 
+                                            BorderThickness="2" 
+                                            Background="LightCyan"
+                                            Padding="4">
+                                        <ScrollViewer x:Name="PART_ContentHost" Focusable="False"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                </TextBox.Style>
+            </TextBox>
+            
+            <TextBlock Grid.Row="5" HorizontalAlignment="Center" Margin="15" FontSize="20" FontWeight="Light">User Name
+                <TextBlock.Style>
+                    <Style TargetType="TextBlock">
+                        <Setter Property="FontSize" Value="30"></Setter>
+                        <Setter Property="FontWeight" Value="Bold"></Setter>
+                        <Setter Property="HorizontalAlignment" Value="Center"></Setter>
+                        <Setter Property="Foreground" Value="LightCyan"></Setter>
+                    </Style>
+                </TextBlock.Style>
+            </TextBlock>
+            <TextBox Grid.Row="6" Width="200" Text="{Binding UserName, UpdateSourceTrigger=PropertyChanged}">
+                <TextBox.Style>
+                    <Style TargetType="TextBox">
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="TextBox">
+                                    <Border x:Name="border" 
+                                            CornerRadius="8" 
+                                            BorderBrush="Black" 
+                                            BorderThickness="2" 
+                                            Background="LightCyan"
+                                            Padding="4">
+                                        <ScrollViewer x:Name="PART_ContentHost" Focusable="False"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                </TextBox.Style>
+            </TextBox>
+            
+            <TextBlock Grid.Row="7" HorizontalAlignment="Center" Margin="15" FontSize="20" FontWeight="Light">Role
+                <TextBlock.Style>
+                    <Style TargetType="TextBlock">
+                        <Setter Property="FontSize" Value="30"></Setter>
+                        <Setter Property="FontWeight" Value="Bold"></Setter>
+                        <Setter Property="HorizontalAlignment" Value="Center"></Setter>
+                        <Setter Property="Foreground" Value="LightCyan"></Setter>
+                    </Style>
+                </TextBlock.Style>
+            </TextBlock>
+            <ComboBox Grid.Row="8"
+                      Width="200"
+                      ItemsSource="{Binding Roles}"
+                      SelectedItem="{Binding SelectedRole, Mode=TwoWay}">
+            </ComboBox>
+            
+            <Button Grid.Row="9" Height="30" Width="200" Margin="20" FontSize="20" FontWeight="Light" Command="{Binding RegisterCommand}">Зарегистрироваться
+                <Button.Style>
+                    <Style TargetType="Button">
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="Button">
+                                    <Border x:Name="regbtn" Background="{TemplateBinding Background}" CornerRadius="10" BorderBrush="Black" BorderThickness="2">
+                                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"></ContentPresenter>
+                                    </Border>
+                                    <ControlTemplate.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter TargetName="regbtn" Property="Background" Value="LightBlue"></Setter>
+                                        </Trigger>
+                                    </ControlTemplate.Triggers>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                </Button.Style>
+            </Button>
+            
+            <Button Grid.Row="10" Height="25" Width="100" FontWeight="Light" Command="{Binding MovingToLoginWindow}" 
+                    CommandParameter="{Binding RelativeSource={RelativeSource AncestorType=Window}}">Уже есть аккаунт?
+                <Button.Style>
+                    <Style TargetType="Button">
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="Button">
+                                    <Border x:Name="btn" Background="{TemplateBinding Background}" CornerRadius="10" BorderBrush="Black" BorderThickness="2">
+                                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"></ContentPresenter>
+                                    </Border>
+                                    <ControlTemplate.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter TargetName="btn" Property="Background" Value="LightBlue"></Setter>
+                                        </Trigger>
+                                    </ControlTemplate.Triggers>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                </Button.Style>
+            </Button>
+        </Grid>
+    </Grid>
+</Window>

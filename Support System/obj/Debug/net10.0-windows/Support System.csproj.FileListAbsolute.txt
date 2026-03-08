@@ -1,0 +1,48 @@
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Support System.exe
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Support System.deps.json
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Support System.runtimeconfig.json
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Support System.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Support System.pdb
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\LoginView.g.cs
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\RegisterView.g.cs
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System_MarkupCompile.cache
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System_MarkupCompile.lref
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\LoginView.baml
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\RegisterView.baml
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System.g.resources
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System.AssemblyInfoInputs.cache
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System.AssemblyInfo.cs
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System.csproj.CoreCompileInputs.cache
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\refint\Support System.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System.pdb
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System.genruntimeconfig.cache
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\ref\Support System.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.AspNetCore.Http.Connections.Client.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.AspNetCore.Http.Connections.Common.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.AspNetCore.SignalR.Client.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.AspNetCore.SignalR.Client.Core.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.Extensions.Features.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support System.csproj.AssemblyReference.cache
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\ModeratorWindowView.g.cs
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\SupportWindowView.g.cs
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\UserWindowView.g.cs
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\ModeratorWindowView.baml
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\SupportWindowView.baml
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Views\UserWindowView.baml
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\Support .ABBF2FAE.Up2Date
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\ClassLibrary1.dll
+C:\Users\Gasta144\RiderProjects\Support System\Support System\bin\Debug\net10.0-windows\ClassLibrary1.pdb
+C:\Users\Gasta144\RiderProjects\Support System\Support System\obj\Debug\net10.0-windows\App.baml
